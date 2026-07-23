@@ -8,7 +8,7 @@ Desarrollador de Software con más de 2 años de experiencia profesional, especi
 ### 🚀 Sobre mí
 Desarrollo y mantengo **6 aplicaciones empresariales en producción**, trabajando en todo el ciclo de vida del software: diseño técnico, desarrollo, testing, despliegues y soporte en producción.
 
-También participo en la toma de decisiones técnicas y coordino el trabajo técnico de **2 desarrolladores**, con el foco puesto en construir software mantenible y fiable.
+También participo en la toma de decisiones técnicas y coordino el trabajo técnico de un equipo de  **2 desarrolladores**, con el foco puesto en construir software mantenible y fiable.
 
 Además de mi experiencia con .NET, cuento con experiencia práctica en desarrollo para Android e iOS, incluyendo el desarrollo y mantenimiento de procesos en segundo plano y la adaptación de aplicaciones a las principales actualizaciones de plataforma y framework.
 
