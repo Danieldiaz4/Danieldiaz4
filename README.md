@@ -1,34 +1,35 @@
-# Hi, I'm Dani 👋
-Software Developer with 2+ years of professional experience, specializing in **C# and the .NET ecosystem**.
+# ¡Hola! Soy Dani 👋
+Desarrollador de Software con más de 2 años de experiencia profesional, especializado en **C# y el ecosistema .NET**.
 
-🇪🇸 [Leer en español](README.es.md)
+🇬🇧 [Read in English](README.en.md)
 
 ---
 
-### 🚀 About me
-I develop and maintain **6 enterprise applications in production**, working across the full software lifecycle: technical design, development, testing, deployments, and production support.
+### 🚀 Sobre mí
+Desarrollo y mantengo **6 aplicaciones empresariales en producción**, trabajando en todo el ciclo de vida del software: diseño técnico, desarrollo, testing, despliegues y soporte en producción.
 
-I also take part in technical decision-making and coordinate the technical work of **2 developers**, with a strong focus on building maintainable and reliable software.
+También participo en la toma de decisiones técnicas y coordino el trabajo técnico de **2 desarrolladores**, con el foco puesto en construir software mantenible y fiable.
 
-In addition to my .NET experience, I have hands-on experience developing for Android and iOS, including developing and maintaining background processes and adapting applications to major platform and framework updates.
+Además de mi experiencia con .NET, cuento con experiencia práctica en desarrollo para Android e iOS, incluyendo el desarrollo y mantenimiento de procesos en segundo plano y la adaptación de aplicaciones a las principales actualizaciones de plataforma y framework.
 
-I'm particularly interested in software engineering, application architecture, scalable systems, and continuously expanding my technical knowledge.
+Me interesa especialmente la ingeniería de software, la arquitectura de aplicaciones, los sistemas escalables y ampliar continuamente mis conocimientos técnicos.
 
-**Main areas of experience:**
+**Áreas principales de experiencia:**
 - C# / .NET / .NET 8 / .NET 9 / .NET MAUI
-- Xamarin → .NET migrations
-- Android & iOS development (incl. background processes)
-- Backend & frontend development
-- Software architecture & technical design
+- Migraciones de Xamarin a .NET
+- Desarrollo Android & iOS (incl. procesos en segundo plano)
+- Desarrollo backend & frontend
+- Arquitectura de software & diseño técnico
 - SQL / SQLite
 - Git
 
 ---
 
-### 🛠️ Tech Stack
+### 🛠️ Stack Tecnológico
 ![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white)
 ![.NET](https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
 ![.NET MAUI](https://img.shields.io/badge/.NET%20MAUI-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
+![Xamarin](https://img.shields.io/badge/Xamarin-3498DB?style=for-the-badge&logo=xamarin&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
 ![Swift](https://img.shields.io/badge/Swift-FA7343?style=for-the-badge&logo=swift&logoColor=white)
@@ -40,11 +41,11 @@ I'm particularly interested in software engineering, application architecture, s
 
 ---
 
-### 📊 GitHub Stats
-![Dani's GitHub stats](https://github-readme-stats.vercel.app/api?username=Danieldiaz4&show_icons=true&theme=default)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Danieldiaz4&layout=compact)
+### 📊 Estadísticas de GitHub
+![Estadísticas de Dani](https://github-readme-stats.vercel.app/api?username=Danieldiaz4&show_icons=true&theme=default&locale=es)
+![Lenguajes principales](https://github-readme-stats.vercel.app/api/top-langs/?username=Danieldiaz4&layout=compact&locale=es)
 
 ---
 
-### 📫 Contact
+### 📫 Contacto
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:danieldiaz.duenas04@gmail.com)
