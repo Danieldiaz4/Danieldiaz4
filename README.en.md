@@ -28,13 +28,14 @@ Monthly expense tracker that **works offline** and keeps your data **on your dev
 
 <!-- TODO: add a screenshot or GIF, e.g. ![numa](https://raw.githubusercontent.com/Danieldiaz4/numa/master/docs/screenshot.png) -->
 
-#### StudyFlow *(in progress · Azure deployment coming soon)*
-Cross-platform app to organize study goals, time study sessions (with a Pomodoro mode) and track weekly progress. Works offline, with an optional social layer.
+#### [StudyFlow](https://github.com/Danieldiaz4/StudyFlow)
+Cross-platform app to plan your study time, time study sessions (with a Pomodoro mode) and track progress. Works **offline**, with an optional social layer.
 
 - **.NET MAUI (.NET 10)** app for Android, iOS and Windows, with on-device SQLite
+- On Windows: study calendar, ambient sounds generated in code, a **campfire simulated in real time** and control of the music playing on the PC
 - **Own ASP.NET Core API (Minimal APIs)** that I designed and built: accounts with ASP.NET Core Identity and JWT with refresh tokens, friendships via invite codes, shared achievements, reactions and privacy settings
 - **Entity Framework Core** with migrations and SQL Server, plus test projects for both the app and the API
-- The API will be deployed on **Azure App Service**, with **Azure SQL** as the database
+- Infrastructure as code with **Bicep** for **Azure App Service** and **Azure SQL**
 
 ---
 
@@ -59,7 +60,7 @@ Cross-platform app to organize study goals, time study sessions (with a Pomodoro
 
 ### 🌱 Currently
 <!-- TODO: adjust to what you're actually doing -->
-Building StudyFlow and getting its API ready to deploy on Azure, and going deeper into software architecture and scalable systems.
+Building [StudyFlow](https://github.com/Danieldiaz4/StudyFlow) and going deeper into software architecture and scalable systems.
 
 ---
 

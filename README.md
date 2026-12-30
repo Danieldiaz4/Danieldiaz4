@@ -28,13 +28,14 @@ Control de gastos mensuales que **funciona sin conexión** y guarda los datos **
 
 <!-- TODO: añade una captura o GIF, p. ej. ![numa](https://raw.githubusercontent.com/Danieldiaz4/numa/master/docs/screenshot.png) -->
 
-#### StudyFlow *(en desarrollo · despliegue en Azure próximamente)*
-App multiplataforma para organizar objetivos de estudio, cronometrar sesiones (con modo Pomodoro) y seguir el progreso semanal. Funciona sin conexión y tiene una parte social opcional.
+#### [StudyFlow](https://github.com/Danieldiaz4/StudyFlow)
+App multiplataforma para planificar el estudio, cronometrar sesiones (con modo Pomodoro) y seguir el progreso. Funciona **sin conexión** y tiene una parte social opcional.
 
 - App en **.NET MAUI (.NET 10)** para Android, iOS y Windows, con SQLite en el dispositivo
+- En Windows: calendario de estudio, sonidos de ambiente generados por código, **hoguera simulada en tiempo real** y control de la música del equipo
 - **API propia en ASP.NET Core (Minimal APIs)**, diseñada y desarrollada por mí: cuentas con ASP.NET Core Identity y JWT con tokens de refresco, amistades por código de invitación, logros compartidos, reacciones y privacidad
 - **Entity Framework Core** con migraciones y SQL Server, y proyectos de tests para la app y la API
-- La API se desplegará en **Azure App Service** con **Azure SQL** como base de datos
+- Infraestructura como código con **Bicep** para **Azure App Service** y **Azure SQL**
 
 ---
 
@@ -59,7 +60,7 @@ App multiplataforma para organizar objetivos de estudio, cronometrar sesiones (c
 
 ### 🌱 Ahora mismo
 <!-- TODO: ajústalo a lo que estés haciendo de verdad -->
-Desarrollando StudyFlow y preparando el despliegue de su API en Azure, y profundizando en arquitectura de software y sistemas escalables.
+Desarrollando [StudyFlow](https://github.com/Danieldiaz4/StudyFlow) y profundizando en arquitectura de software y sistemas escalables.
 
 ---
 
