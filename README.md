@@ -35,7 +35,7 @@ App multiplataforma para planificar el estudio, cronometrar sesiones (con modo P
 - En Windows: calendario de estudio, sonidos de ambiente generados por código, **hoguera simulada en tiempo real** y control de la música del equipo
 - **API propia en ASP.NET Core (Minimal APIs)**, diseñada y desarrollada por mí: cuentas con ASP.NET Core Identity y JWT con tokens de refresco, amistades por código de invitación, logros compartidos, reacciones y privacidad
 - **Entity Framework Core** con migraciones y SQL Server, y proyectos de tests para la app y la API
-- Infraestructura como código con **Bicep** para **Azure App Service** y **Azure SQL**
+- API **desplegada en Azure** (App Service y Azure SQL), con la infraestructura como código en **Bicep**
 
 ---
 

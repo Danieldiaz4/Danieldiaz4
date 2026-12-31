@@ -35,7 +35,7 @@ Cross-platform app to plan your study time, time study sessions (with a Pomodoro
 - On Windows: study calendar, ambient sounds generated in code, a **campfire simulated in real time** and control of the music playing on the PC
 - **Own ASP.NET Core API (Minimal APIs)** that I designed and built: accounts with ASP.NET Core Identity and JWT with refresh tokens, friendships via invite codes, shared achievements, reactions and privacy settings
 - **Entity Framework Core** with migrations and SQL Server, plus test projects for both the app and the API
-- Infrastructure as code with **Bicep** for **Azure App Service** and **Azure SQL**
+- API **deployed on Azure** (App Service and Azure SQL), with infrastructure as code in **Bicep**
 
 ---
 
